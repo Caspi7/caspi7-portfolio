@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <!-- Rounded squircle app icon container -->
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="#10334c" />
+  <rect x="14" y="14" width="228" height="228" rx="52" stroke="#1e4d6e" stroke-width="2" />
+
+  <!-- Back cyan folder/repo tab silhouette -->
+  <path
+    d="M52 84 C52 72.954 60.954 64 72 64 L106 64 C112.5 64 118.4 67.1 122 72.3 L127.5 80 L184 80 C195.046 80 204 88.954 204 100 L204 172 C204 183.046 195.046 192 184 192 L72 192 C60.954 192 52 183.046 52 172 Z"
+    fill="#5fc4e9"
+  />
+
+  <!-- Top-edge sky highlight on folder body -->
+  <path
+    d="M52 104 C52 95.163 59.163 88 68 88 L188 88 C196.837 88 204 95.163 204 104 L204 112 C204 103.163 196.837 96 188 96 L68 96 C59.163 96 52 103.163 52 112 Z"
+    fill="#e6f7ff"
+    opacity="0.85"
+  />
+
+  <!-- Subtle repo branch / file glyph lines inside cyan silhouette -->
+  <rect x="74" y="118" width="66" height="10" rx="5" fill="#10334c" opacity="0.28" />
+  <rect x="74" y="138" width="48" height="10" rx="5" fill="#10334c" opacity="0.22" />
+  <rect x="74" y="158" width="76" height="10" rx="5" fill="#10334c" opacity="0.18" />
+
+  <!-- Warm gold focal badge / bookmark accent with crisp dark-navy separation stroke -->
+  <path
+    d="M150 56 L194 56 C199.523 56 204 60.477 204 66 L204 134 L172 114 L140 134 L140 66 C140 60.477 144.477 56 150 56 Z"
+    fill="#ffd373"
+    stroke="#10334c"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <circle cx="172" cy="84" r="9" fill="#10334c" />
+</svg>

@@ -1,0 +1,236 @@
+{
+  "profile": {
+    "login": "Caspi7",
+    "name": null,
+    "avatar_url": "https://avatars.githubusercontent.com/u/63147401?v=4",
+    "html_url": "https://github.com/Caspi7",
+    "bio": null,
+    "public_repos": 4
+  },
+  "generatedAt": "2026-12-01T19:27:24.428Z",
+  "repos": [
+    {
+      "name": "antigravity-sync",
+      "description": null,
+      "html_url": "https://github.com/Caspi7/antigravity-sync",
+      "homepage": null,
+      "language": "Rust",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "plauncher"
+      ],
+      "updated_at": "2026-11-27T18:58:05Z",
+      "pushed_at": "2026-12-01T19:17:00Z",
+      "default_branch": "main",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null
+      },
+      "latestRelease": {
+        "tag_name": "v2.3.0",
+        "name": "Antigravity Sync v2.3.0",
+        "html_url": "https://github.com/Caspi7/antigravity-sync/releases/tag/v2.3.0",
+        "published_at": "2026-12-01T19:15:51Z",
+        "assets": [
+          {
+            "name": "AntigravitySync_Setup_x64_2.3.0.exe",
+            "browser_download_url": "https://github.com/Caspi7/antigravity-sync/releases/download/v2.3.0/AntigravitySync_Setup_x64_2.3.0.exe",
+            "content_type": "application/x-msdownload",
+            "size": 4398175
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Caspi7/antigravity-sync/releases/download/v2.3.0/SHA256SUMS.txt",
+            "content_type": "text/plain; charset=utf-8",
+            "size": 103
+          }
+        ]
+      },
+      "readmeExcerpt": "Antigravity Sync (Rust + Slint) Native Windows 11 Fluent desktop utility, launcher, and 1-click installer to sync your Antigravity conversations, brain artifacts, annotations, config/skills, and storage across machines via Google Drive, OneDrive, or Dropbox. Features (v2.3.0) Rust + Slint Native GUI"
+    },
+    {
+      "name": "file-inventory",
+      "description": "Windows desktop application for browsing and searching file catalogs across drives.",
+      "html_url": "https://github.com/Caspi7/file-inventory",
+      "homepage": null,
+      "language": "C#",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "plauncher"
+      ],
+      "updated_at": "2026-11-27T18:58:01Z",
+      "pushed_at": "2026-11-27T20:19:12Z",
+      "default_branch": "main",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null
+      },
+      "latestRelease": {
+        "tag_name": "v1.6.10",
+        "name": "File Inventory 1.6.10 — Plauncher Integration & High-Res Logo",
+        "html_url": "https://github.com/Caspi7/file-inventory/releases/tag/v1.6.10",
+        "published_at": "2026-11-27T20:19:12Z",
+        "assets": [
+          {
+            "name": "FileInventory_Setup_x64_1.6.10.exe",
+            "browser_download_url": "https://github.com/Caspi7/file-inventory/releases/download/v1.6.10/FileInventory_Setup_x64_1.6.10.exe",
+            "content_type": "application/x-msdownload",
+            "size": 6780362
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Caspi7/file-inventory/releases/download/v1.6.10/SHA256SUMS.txt",
+            "content_type": "text/plain; charset=utf-8",
+            "size": 102
+          }
+        ]
+      },
+      "readmeExcerpt": "File Inventory A local Windows 10/11 desktop app for searching filenames and folders across mounted volumes and offline archives. This source build uses .NET 8 WinForms and SQLite. Search runs against the catalog, including while a scan stages a replacement snapshot. Build and run On Windows, instal"
+    },
+    {
+      "name": "kp04-c-check-desktop",
+      "description": null,
+      "html_url": "https://github.com/Caspi7/kp04-c-check-desktop",
+      "homepage": null,
+      "language": "Slint",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "plauncher"
+      ],
+      "updated_at": "2026-12-01T19:16:03Z",
+      "pushed_at": "2026-12-01T19:16:08Z",
+      "default_branch": "main",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null
+      },
+      "latestRelease": {
+        "tag_name": "v1.1.0",
+        "name": "KP04 C-Check Planner v1.1.0",
+        "html_url": "https://github.com/Caspi7/kp04-c-check-desktop/releases/tag/v1.1.0",
+        "published_at": "2026-12-01T19:16:08Z",
+        "assets": [
+          {
+            "name": "KP04-C-Check-Planner_Setup_x64_1.1.0.exe",
+            "browser_download_url": "https://github.com/Caspi7/kp04-c-check-desktop/releases/download/v1.1.0/KP04-C-Check-Planner_Setup_x64_1.1.0.exe",
+            "content_type": "application/x-msdownload",
+            "size": 9264619
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Caspi7/kp04-c-check-desktop/releases/download/v1.1.0/SHA256SUMS.txt",
+            "content_type": "text/plain; charset=utf-8",
+            "size": 107
+          }
+        ]
+      },
+      "readmeExcerpt": "KP-04 — C-checkplanningsdemo (Rust + Slint Desktopapplicatie) Een lokaal draaiend proof of concept voor KP-04 in Rust + Slint (v1.0.0), zonder browser of externe cloudservice. Direct starten Geïnstalleerd: Open KP-04 C-checkplanningsdemo via het Startmenu of bureaublad. Vanuit broncode: cargo run --"
+    },
+    {
+      "name": "llm-usage-board",
+      "description": null,
+      "html_url": "https://github.com/Caspi7/llm-usage-board",
+      "homepage": null,
+      "language": "Rust",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "plauncher"
+      ],
+      "updated_at": "2026-12-01T19:16:22Z",
+      "pushed_at": "2026-12-01T19:16:25Z",
+      "default_branch": "main",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null
+      },
+      "latestRelease": {
+        "tag_name": "v1.3.0",
+        "name": "LLM Usage Board v1.3.0",
+        "html_url": "https://github.com/Caspi7/llm-usage-board/releases/tag/v1.3.0",
+        "published_at": "2026-12-01T19:16:26Z",
+        "assets": [
+          {
+            "name": "LlmUsageBoard_Setup_x64_1.3.0.exe",
+            "browser_download_url": "https://github.com/Caspi7/llm-usage-board/releases/download/v1.3.0/LlmUsageBoard_Setup_x64_1.3.0.exe",
+            "content_type": "application/x-msdownload",
+            "size": 7716366
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://github.com/Caspi7/llm-usage-board/releases/download/v1.3.0/SHA256SUMS.txt",
+            "content_type": "text/plain; charset=utf-8",
+            "size": 101
+          }
+        ]
+      },
+      "readmeExcerpt": "LLM Usage Board LLM Usage Board is a Windows 11 desktop dashboard and widget for tracking LLM usage. It brings local CLI and cloud API usage into one view so you can see your current limits and review usage over time. Features View usage and available quota or reset information for configured provid"
+    },
+    {
+      "name": "Plauncher",
+      "description": "Native Windows 11 Fluent app store & launcher for installing, updating, and managing Caspi7 desktop tools.",
+      "html_url": "https://github.com/Caspi7/Plauncher",
+      "homepage": "https://caspi7-portfolio.vercel.app/downloads/Plauncher_Setup_x64_1.2.1.exe",
+      "language": "Rust",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "plauncher",
+        "rust",
+        "slint",
+        "windows"
+      ],
+      "updated_at": "2026-12-01T19:27:00Z",
+      "pushed_at": "2026-12-01T19:27:00Z",
+      "default_branch": "main",
+      "license": {
+        "key": "other",
+        "name": "Elastic License 2.0 (ELv2)",
+        "spdx_id": "ELv2",
+        "url": null
+      },
+      "latestRelease": {
+        "tag_name": "v1.2.1",
+        "name": "Plauncher v1.2.1",
+        "html_url": "https://caspi7-portfolio.vercel.app/downloads/Plauncher_Setup_x64_1.2.1.exe",
+        "published_at": "2026-12-01T19:27:00Z",
+        "assets": [
+          {
+            "name": "Plauncher_Setup_x64_1.2.1.exe",
+            "browser_download_url": "https://caspi7-portfolio.vercel.app/downloads/Plauncher_Setup_x64_1.2.1.exe",
+            "content_type": "application/x-msdownload",
+            "size": 5926132
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "browser_download_url": "https://caspi7-portfolio.vercel.app/downloads/Plauncher_SHA256SUMS.txt",
+            "content_type": "text/plain; charset=utf-8",
+            "size": 97
+          }
+        ]
+      },
+      "readmeExcerpt": "Plauncher Native Windows 11 Fluent desktop app store and launcher built with Rust + Slint. Discovers, installs, verifies (SHA-256), and updates Caspi7 desktop utilities with 1-click Inno Setup handoff, 4-mode theme support, and built-in self-updating."
+    }
+  ]
+}
